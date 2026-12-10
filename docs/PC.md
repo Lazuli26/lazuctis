@@ -24,8 +24,9 @@ No se distribuye el juego, mundos ni cuentas. Proyecto comunitario no oficial.
 
 ## Si ya tenías un kit anterior
 
-Desde el 10 de diciembre de 2026 el servidor carga **18 mods**, con **Sophisticated Core `0.5.4-lazuctis.3`** y **Falling Trees `0.5.6-lazuctis.1`**. El servidor compara las versiones: sin esa versión no entras.
+Desde el 10 de diciembre de 2026 el servidor carga **18 mods**, con **Sophisticated Core `0.5.4-lazuctis.3`**, **Falling Trees `0.5.6-lazuctis.1`** y **Carry On `0.5.7-lazuctis.1`**. El servidor compara las versiones: sin esa versión no entras.
 
-- **Kit v1.2.2** (o posterior): ya trae los 18 mods con Sophisticated Core `.3`; vuelve a importarlo.
+- **Kit v1.2.3** (o posterior): ya trae los 18 mods con Sophisticated Core `.3`; vuelve a importarlo.
 - **Actualización a mano:** reemplaza `sophisticatedcore-0.5.4-lazuctis.2.smod` por [`sophisticatedcore-0.5.4-lazuctis.3.smod`](https://github.com/Lazuli26/lazuctis/releases/download/v1.2.2/sophisticatedcore-0.5.4-lazuctis.3.smod), añade `fallingtrees-0.5.6-lazuctis.1.smod` (obligatorio; hay una variante para cada plataforma, usa la de tu kit) y `better_inventory-1.0.3.smod` (solo cliente, opcional), y compila otra vez.
-- La `.3` corrige un bloqueo al abrir almacenamientos de Sophisticated que también se daba en mundos locales.
+- Carry On `.1`: para levantar cofres y mobs basta agacharse y hacer clic derecho con las manos vacías (en táctil, agacharse y el botón de interacción secundaria); ya no hace falta mantener la tecla de Carry On.
+- La `.3` de Sophisticated Core corrige un bloqueo al abrir almacenamientos de Sophisticated que también se daba en mundos locales.
