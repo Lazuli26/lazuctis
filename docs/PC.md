@@ -1,0 +1,23 @@
+# Lazuctis en PC
+
+**Servidor:** `mcgraw-pointing.tun.ply.gg:47219` (solo está disponible con el equipo anfitrión encendido).
+**Base exacta:** Sunrise `dev-2026-11-26-ba1f24e` (Minecraft 26.3). No uses otra Nightly ni los archivos del kit Android. Probado en Linux; Windows no se ha probado.
+
+## Pasos
+
+1. Descarga [`Lazuctis-PC.zip`](https://github.com/Lazuli26/lazuctis/releases/latest/download/Lazuctis-PC.zip) y extráelo.
+2. En [Sunrise Launcher](https://github.com/sunrise-org/sunrise-launcher) prepara la base indicada y crea un **perfil separado** para Lazuctis. El launcher puede pedir una cuenta Microsoft con Minecraft Java para preparar e iniciar el cliente; el servidor no exige autenticación.
+3. Copia los **18 `.smod`** de `mods/` a `sunrise-native-mods/` del perfil. `sunrise-mods.txt` es el preset para un perfil nuevo; si reutilizas un perfil, no sobrescribas tus preferencias.
+4. Compila los mods nativos con **Native mods → Build** (o por CLI: `sunrise-launcher native-build --instance NOMBRE --trust-native-code`). Los mods nativos se ejecutan con tus permisos: usa esa opción solo para estos archivos y solo si confías en ellos. `SHA256SUMS` permite verificarlos.
+5. Opcional: instala y activa `Lazuctis-Espanol.zip` en el perfil y elige **Español (México)**.
+6. En **Multijugador** agrega la dirección del servidor y entra.
+
+El servidor **exige Falling Trees**: si falta algún mod o la versión no coincide, no podrás entrar. Si dice que los mods no coinciden, revisa que los 18 estén activos y vuelve a compilar.
+
+## El mundo
+
+- El mundo es **nuevo** (diciembre de 2026) y usa el datapack **Terralith** para la generación de biomas. **No tienes que instalar Terralith en tu cliente**: lo aplica el servidor. Un cliente PC sin Terralith pudo entrar al mundo; el aspecto de los biomas desde un cliente nuevo no se ha comprobado de forma sistemática.
+- Reglas del servidor: **no pierdes el inventario al morir** (`keep_inventory`), **reapareces al instante** sin pantalla de muerte y **los mobs no destruyen el terreno** (los creepers no abren cráteres; esto también limita a otros mobs, como los endermen).
+- En el spawn hay una Wayfarer Stone y, cerca, un cofre, un horno, un almacenamiento doble y un lobo domesticado migrados del mundo anterior.
+
+No se distribuye el juego, mundos ni cuentas. Proyecto comunitario no oficial.
