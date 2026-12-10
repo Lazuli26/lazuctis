@@ -21,3 +21,7 @@ El servidor **exige Falling Trees**: si falta algún mod o la versión no coinci
 - En el spawn hay una Wayfarer Stone y, cerca, un cofre, un horno, un almacenamiento doble y un lobo domesticado migrados del mundo anterior.
 
 No se distribuye el juego, mundos ni cuentas. Proyecto comunitario no oficial.
+
+## Si ya tenías el kit anterior (16 mods)
+
+Desde el 9 de diciembre de 2026 el servidor carga **18 mods**. Añade `fallingtrees-0.5.6.smod` (obligatorio) y `better_inventory-1.0.3.smod` (solo cliente, opcional) del kit v1.2.0, activa y compila otra vez. Sophisticated Core `0.5.4-lazuctis.2` del kit sigue siendo válido: el servidor usa una versión corregida (`.3`) y no hace falta que la instales.
