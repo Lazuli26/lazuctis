@@ -26,8 +26,8 @@ No se distribuye el juego, mundos, APK modificadas ni cuentas. Proyecto comunita
 
 ## Si ya tenías un kit anterior
 
-Desde el 10 de diciembre de 2026 el servidor carga **18 mods** y **Sophisticated Core `0.5.4-lazuctis.3`**. El servidor compara las versiones: sin esa versión no entras.
+Desde el 10 de diciembre de 2026 el servidor carga **18 mods**, con **Sophisticated Core `0.5.4-lazuctis.3`** y **Falling Trees `0.5.6-lazuctis.1`**. El servidor compara las versiones: sin esa versión no entras.
 
-- **Kit v1.2.1** (o posterior): ya trae los 18 mods con Sophisticated Core `.3`; vuelve a importarlo.
-- **Actualización a mano:** reemplaza `sophisticatedcore-0.5.4-lazuctis.2.smod` por [`sophisticatedcore-0.5.4-lazuctis.3.smod`](https://github.com/Lazuli26/lazuctis/releases/download/v1.2.1/sophisticatedcore-0.5.4-lazuctis.3.smod), añade `fallingtrees-0.5.6.smod` (obligatorio) y `better_inventory-1.0.3.smod` (solo cliente, opcional), y compila otra vez.
+- **Kit v1.2.2** (o posterior): ya trae los 18 mods con Sophisticated Core `.3`; vuelve a importarlo.
+- **Actualización a mano:** reemplaza `sophisticatedcore-0.5.4-lazuctis.2.smod` por [`sophisticatedcore-0.5.4-lazuctis.3.smod`](https://github.com/Lazuli26/lazuctis/releases/download/v1.2.2/sophisticatedcore-0.5.4-lazuctis.3.smod), añade `fallingtrees-0.5.6-lazuctis.1.smod` (obligatorio; hay una variante para cada plataforma, usa la de tu kit) y `better_inventory-1.0.3.smod` (solo cliente, opcional), y compila otra vez.
 - La `.3` corrige un bloqueo al abrir almacenamientos de Sophisticated que también se daba en mundos locales.
