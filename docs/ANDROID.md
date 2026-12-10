@@ -16,7 +16,7 @@ El servidor **exige Falling Trees**: si dice que los mods no coinciden, revisa q
 
 ## El mundo
 
-- El mundo es **nuevo** (diciembre de 2026) y usa el datapack **Terralith** para los biomas. **No instales Terralith en el teléfono**: lo aplica el servidor. Esto se comprobó con un cliente PC; **no se ha probado todavía con un cliente Android**.
+- El mundo es **nuevo** (diciembre de 2026) y usa el datapack **Terralith** para los biomas. **No instales Terralith en el teléfono**: lo aplica el servidor. Se comprobó entrando con clientes PC y Android sin tenerlo instalado.
 - Reglas del servidor: **no pierdes el inventario al morir**, **reapareces al instante** sin pantalla de muerte y **los mobs no destruyen el terreno** (los creepers no abren cráteres; esto también limita a otros mobs, como los endermen).
 - En el spawn hay una Wayfarer Stone y, cerca, un cofre, un horno, un almacenamiento doble y un lobo domesticado migrados del mundo anterior.
 
