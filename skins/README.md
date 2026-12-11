@@ -11,3 +11,16 @@ esta carpeta, según su nombre de jugador.
 - Para quitarla, borra el archivo: se vuelve a la skin por defecto.
 
 Solo la ven quienes tienen el mod; el servidor no cambia nada.
+
+## Skins actuales
+
+| Jugador | Archivo | Origen |
+|---|---|---|
+| Lazuli26 | `lazuli26.png` | Skin oficial de su cuenta (slim) |
+| FlamoPM | `flamopm.png` | Skin oficial de su cuenta |
+| Celeste | `celeste.png` | **Provisional** para pruebas (skin pública de GeminiTay) |
+| Chris05 | `chris05.png` | **Provisional** para pruebas (skin pública de MumboJumbo) |
+| Yeka | `yeka.png` | **Provisional** para pruebas (skin pública de Pearlescentmoon) |
+| pepa | `pepa.png` | **Provisional** para pruebas (skin pública de Grian) |
+
+Las provisionales se reemplazan subiendo el PNG propio con el mismo nombre.
