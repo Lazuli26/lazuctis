@@ -12,6 +12,6 @@ El flujo de descarga y compilación se probó en Linux con el launcher equivalen
 
 ## Instalación manual en Sunrise Launcher
 
-Descarga el [kit PC](https://github.com/Lazuli26/lazuctis/releases/latest/download/Lazuctis-PC.zip) y sigue su `LEEME.md`: prepara la base indicada, instala los **19 `.smod`** en un perfil separado y compila. Respeta especialmente `mod.jei:false`, `mod.geckolib:false` y `mod.sunrise_inventory:true`. El paquete de español contiene las guías GuideME.
+Descarga el [kit PC](https://github.com/Lazuli26/lazuctis/releases/latest/download/Lazuctis-PC.zip) y sigue su `LEEME.md`: prepara la base indicada, instala los **20 `.smod`** en un perfil separado y compila. Respeta especialmente `mod.jei:false`, `mod.geckolib:false` y `mod.sunrise_inventory:true`. El paquete de español contiene las guías GuideME.
 
 Los mods nativos se ejecutan con tus permisos: instala solo archivos de confianza y verifica las sumas SHA-256. El servidor aplica Terralith; no hace falta instalarlo en el cliente. El paquete no incluye el juego, cuentas ni mundos.
