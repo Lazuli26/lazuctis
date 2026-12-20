@@ -9,6 +9,6 @@
 5. Comprueba que el paquete **Lazuctis-Espanol** esté activo en **Opciones → Paquetes de recursos**, y selecciona **Español (México)** para las guías.
 6. En **Multijugador**, agrega el servidor indicado arriba y entra.
 
-Como alternativa existe el [kit Android manual](https://github.com/Lazuli26/lazuctis/releases/latest/download/Lazuctis-Android.zip); sus instrucciones están dentro. El kit contiene 20 mods para este cliente. Los mods nativos se ejecutan con los permisos de la app: usa solo fuentes de confianza.
+Como alternativa existe el [kit Android manual](https://github.com/Lazuli26/lazuctis/releases/latest/download/Lazuctis-Android.zip); sus instrucciones están dentro. El kit contiene 21 mods para este cliente. Los mods nativos se ejecutan con los permisos de la app: usa solo fuentes de confianza.
 
 El servidor aplica Terralith; no lo instales en el cliente. Este proyecto comunitario no incluye el juego, cuentas ni mundos.
